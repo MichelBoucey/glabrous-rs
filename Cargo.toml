@@ -6,7 +6,6 @@ authors = ["Michel Boucey <michel.boucey@gmail.com>"]
 edition = "2024"
 categories = ["template-engine"]
 license = "GPL-3.0"
-homepage = "https://github.com/MichelBoucey/glabrous-rs"
 repository = "https://github.com/MichelBoucey/glabrous-rs"
 exclude = [".github/*", ".gitignore", "target/*"]
 
